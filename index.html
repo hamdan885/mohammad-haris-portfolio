@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MOHAMMAD HARIS | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0b1020;
+  --card:#111936;
+  --text:#e5e7eb;
+  --blue:#38bdf8;
+  --purple:#a78bfa;
+  --green:#4ade80;
+  --pink:#fb7185;
+}
+
+.light{
+  --bg:#f8fafc;
+  --card:#ffffff;
+  --text:#020617;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Poppins,sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  transition:0.4s;
+}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:15px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:linear-gradient(90deg,var(--blue),var(--purple));
+  z-index:1000;
+}
+
+nav h2{
+  color:#020617;
+}
+
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:#020617;
+  font-weight:600;
+}
+
+.toggle{
+  background:#020617;
+  color:#fff;
+  padding:6px 14px;
+  border-radius:20px;
+  cursor:pointer;
+  font-size:14px;
+}
+
+/* SECTIONS */
+section{
+  padding:90px 8%;
+}
+
+.title{
+  text-align:center;
+  font-size:2.3rem;
+  margin-bottom:50px;
+  background:linear-gradient(90deg,var(--blue),var(--pink));
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+/* HERO */
+.hero{
+  padding-top:140px;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:3rem;
+  background:linear-gradient(90deg,var(--blue),var(--purple));
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+.hero p{
+  max-width:750px;
+  margin:20px auto;
+  opacity:0.9;
+}
+
+/* CARDS */
+.card{
+  background:var(--card);
+  padding:30px;
+  border-radius:18px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* ABOUT */
+.about{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+}
+
+/* SKILLS */
+.skill{
+  margin-bottom:20px;
+}
+
+.skill span{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:6px;
+}
+
+.bar{
+  background:#1e293b;
+  height:12px;
+  border-radius:20px;
+  overflow:hidden;
+}
+
+.bar div{
+  height:100%;
+  background:linear-gradient(90deg,var(--green),var(--blue));
+}
+
+/* PROJECTS */
+.projects{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.project1{border-left:5px solid var(--blue);}
+.project2{border-left:5px solid var(--purple);}
+.project3{border-left:5px solid var(--green);}
+
+/* CLIMATE */
+.climate{
+  background:linear-gradient(120deg,#052e16,#020617);
+}
+
+/* CONTACT */
+.contact p{
+  text-align:center;
+  margin:12px 0;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px;
+  background:#020617;
+  opacity:0.9;
+}
+
+@media(max-width:768px){
+  .about{
+    grid-template-columns:1fr;
+  }
+  .hero h1{
+    font-size:2.2rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Haris</h2>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="toggle" onclick="theme()">Dark / Light</div>
+</nav>
+
+<section id="home" class="hero">
+  <h1>Mohammad Haris</h1>
+  <p>
+    I am a Class 11th student. I studied at <b>Shibli School, Amilo</b> (a school, not a madarsa)
+    and currently I am studying at <b>AMU Aligarh</b>.
+    I am interested in coding, AI, ML, digital education, climate change and nature.
+  </p>
+</section>
+
+<section id="about">
+  <h2 class="title">About Me</h2>
+  <div class="about">
+    <div class="card">
+      <h3>Background</h3>
+      <p>
+        Shibli School helped me build discipline and academic clarity.
+        Now at AMU, I am focusing on modern education and technology.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Vision</h3>
+      <p>
+        I want to combine technology, AI and climate awareness to
+        build a better and responsible digital future.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="title">Skills & Interests</h2>
+
+  <div class="skill">
+    <span><b>HTML</b><b>80%</b></span>
+    <div class="bar"><div style="width:80%"></div></div>
+  </div>
+
+  <div class="skill">
+    <span><b>CSS</b><b>70%</b></span>
+    <div class="bar"><div style="width:70%"></div></div>
+  </div>
+
+  <div class="skill">
+    <span><b>JavaScript</b><b>60%</b></span>
+    <div class="bar"><div style="width:60%"></div></div>
+  </div>
+
+  <div class="skill">
+    <span><b>AI & ML</b><b>Learning</b></span>
+    <div class="bar"><div style="width:40%"></div></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="title">Projects & Ideas</h2>
+  <div class="projects">
+    <div class="card project1">
+      <h3>Portfolio Website</h3>
+      <p>Modern personal portfolio with dark/light mode.</p>
+    </div>
+    <div class="card project2">
+      <h3>Climate Awareness Website</h3>
+      <p>Spreading awareness about climate change using tech.</p>
+    </div>
+    <div class="card project3">
+      <h3>Digital Education Platform</h3>
+      <p>Future idea for online learning and education.</p>
+    </div>
+  </div>
+</section>
+
+<section class="climate">
+  <h2 class="title">Technology & Nature</h2>
+  <div class="card">
+    <p>
+      Technology should help protect nature.
+      AI and digital tools can play a big role in climate solutions.
+    </p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="title">Contact</h2>
+  <p>📍 Aligarh, India</p>
+  <p>📧 Email: your-email@example.com</p>
+  <p>📞 Phone: Available on request</p>
+</section>
+
+<footer>
+  © 2026 Mohammad Haris • Dream • Learn • Build
+</footer>
+
+<script>
+function theme(){
+  document.body.classList.toggle("light");
+}
+</script>
+
+</body>
+</html>
